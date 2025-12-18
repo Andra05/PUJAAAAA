@@ -1,0 +1,82 @@
+{
+    "AP": {
+        "label": "1. Algoritma Pemrograman",
+        "value": "B"
+    },
+    "APP": {
+        "label": "2. Algoritma Pemrograman Praktik",
+        "value": "A"
+    },
+    "AL": {
+        "label": "3. Aljabar Linier",
+        "value": "A"
+    },
+    "AOK": {
+        "label": "4. Arsitektur & Organisasi Komputer",
+        "value": "B"
+    },
+    "BDP": {
+        "label": "5. Basis Data Praktik",
+        "value": "C"
+    },
+    "BD": {
+        "label": "6. Basis data",
+        "value": "A"
+    },
+    "K2": {
+        "label": "7. Kalkulus 2",
+        "value": "B"
+    },
+    "KB": {
+        "label": "8. Kecerdasan Buatan",
+        "value": "B"
+    },
+    "MSI": {
+        "label": "9. Matematika & Statistika Informatika",
+        "value": "B"
+    },
+    "MD": {
+        "label": "10. Matematika Diskrit",
+        "value": "B"
+    },
+    "PBOP": {
+        "label": "11. Pemrograman Berorientasi Objek Praktik",
+        "value": "C"
+    },
+    "PW": {
+        "label": "12. Pemrograman Web",
+        "value": "A"
+    },
+    "PWP": {
+        "label": "13. Pemrograman Web Praktik",
+        "value": "C"
+    },
+    "PWM": {
+        "label": "14. Pengembangan Web dan Mobile",
+        "value": "B"
+    },
+    "RPL": {
+        "label": "15. Rekayasa Perangkat Lunak",
+        "value": "A"
+    },
+    "SBLI": {
+        "label": "16. Sistem Bilangan & Logika Informatika",
+        "value": "A"
+    },
+    "SO": {
+        "label": "17. Sistem Operasi",
+        "value": "C"
+    },
+    "SP": {
+        "label": "18. Statistik & Probabilitas",
+        "value": "B"
+    },
+    "SDA": {
+        "label": "19. Struktur Data & Algoritma",
+        "value": "A"
+    },
+    "SDP": {
+        "label": "20. Struktur Data Praktik",
+        "value": "B"
+    }
+}

@@ -1,0 +1,138 @@
+
+body {
+  font-family: "inter";
+  background-color: #f7f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.back-btn {
+  font-size: 18px;
+  margin-right: 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.form-wrapper {
+  background-color: #f7f8fa;
+}
+
+.form-box {
+  background-color: white;
+  padding: 35px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#form-nilai {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Dua kolom */
+  gap: 20px;
+}
+
+#form-nilai div {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  font-size: 15px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath fill='%23333' d='M1.41 0L6 4.58 10.59 0 12 1.41 6 7.41 0 1.41z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+}
+
+select:focus {
+  border-color: #003366;
+  outline: none;
+}
+
+.bottom-button {
+  grid-column: span 2;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.bottom-button button {
+  background-color: #0055a5;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  font-weight: bold;
+  font-family: "agency FB";
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.bottom-button button:hover {
+  background-color: #003d77;
+}
+
+/* === RESPONSIF MOBILE === */
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .form-box {
+    padding: 16px;
+    border-width: 2px;
+  }
+
+  #form-nilai {
+    grid-template-columns: 1fr; /* Jadi satu kolom */
+  }
+
+  h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  select {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .bottom-button {
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .bottom-button button {
+    width: 100%;
+    padding: 12px;
+  }
+}

@@ -1,0 +1,82 @@
+{
+    "AP": {
+        "label": "1. Algoritma Pemrograman",
+        "value": ""
+    },
+    "APP": {
+        "label": "2. Algoritma Pemrograman Praktik",
+        "value": ""
+    },
+    "AL": {
+        "label": "3. Aljabar Linier",
+        "value": ""
+    },
+    "AOK": {
+        "label": "4. Arsitektur & Organisasi Komputer",
+        "value": ""
+    },
+    "BDP": {
+        "label": "5. Basis Data Praktik",
+        "value": ""
+    },
+    "BD": {
+        "label": "6. Basis data",
+        "value": ""
+    },
+    "K2": {
+        "label": "7. Kalkulus 2",
+        "value": ""
+    },
+    "KB": {
+        "label": "8. Kecerdasan Buatan",
+        "value": ""
+    },
+    "MSI": {
+        "label": "9. Matematika & Statistika Informatika",
+        "value": ""
+    },
+    "MD": {
+        "label": "10. Matematika Diskrit",
+        "value": ""
+    },
+    "PBOP": {
+        "label": "11. Pemrograman Berorientasi Objek Praktik",
+        "value": ""
+    },
+    "PW": {
+        "label": "12. Pemrograman Web",
+        "value": ""
+    },
+    "PWP": {
+        "label": "13. Pemrograman Web Praktik",
+        "value": ""
+    },
+    "PWM": {
+        "label": "14. Pengembangan Web dan Mobile",
+        "value": ""
+    },
+    "RPL": {
+        "label": "15. Rekayasa Perangkat Lunak",
+        "value": ""
+    },
+    "SBLI": {
+        "label": "16. Sistem Bilangan & Logika Informatika",
+        "value": ""
+    },
+    "SO": {
+        "label": "17. Sistem Operasi",
+        "value": ""
+    },
+    "SP": {
+        "label": "18. Statistik & Probabilitas",
+        "value": ""
+    },
+    "SDA": {
+        "label": "19. Struktur Data & Algoritma",
+        "value": ""
+    },
+    "SDP": {
+        "label": "20. Struktur Data Praktik",
+        "value": ""
+    }
+}
